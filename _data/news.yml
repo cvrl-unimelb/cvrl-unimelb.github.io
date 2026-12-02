@@ -12,6 +12,11 @@
 #  Items are sorted by date automatically, so order here does not matter.
 # =====================================================================
 
+- date: 2026-12-02
+  type: paper
+  title: "AAAI 2027 paper accepted"
+  text: "\"Conditional Generative Alignment for Non-Aligned RGB-T Tracking\" accepted at **AAAI 2027**"
+
 - date: 2026-11-25
   type: award
   title: "Rowden White Scholarship"
@@ -26,6 +31,11 @@
   type: paper
   title: "NeurIPS 2026 paper accepted"
   text: "\"Latent Video Prediction for World Modeling: An Evaluation Uncovering Intriguing Favorable Evidence\" accepted at **NeurIPS 2026**"
+  
+- date: 2026-10-02
+  type: paper
+  title: "Two papers accepted by TMLR"
+  text: "Two papers on Image Editing and Alignment of text-to-image models accepted by Trans. Machine Learning Research **TMLR**"
 
 - date: 2026-07-01
   type: paper
