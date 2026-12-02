@@ -120,7 +120,7 @@ phd:
     website: ""
 
   - name: "Shahin Hakemi (UWA)"
-    photo: ""
+    photo: "shahin-hakemi.jpeg"
     since: 2024
     thesis: "Advancing Generative Visual Models"
     interests: ["Machine Learning", "Deep Learning", "Generative AI"]
