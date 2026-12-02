@@ -47,6 +47,11 @@
   title: "Prof. Mubarak Shah visited CVRL"
   text: "UCF Trustee Chair Professor of Computer Science and Director CRCV and IAI at University of Central Florida (UCF) paid an engaging visit at CVRL."  
 
+- date: 2026-02-26
+  type: paper
+  title: "Paper accepted by IEEE TPAMI"
+  text: "\"Efficient Point Cloud Processing With High-Dimensional Positional Encoding and Non-Local MLPs\" accepted by IEEE Trans. Pattern Analysis and Machine Intelligence **IEEE TPAMI**"
+
 - date: 2026-01-31
   type: paper
   title: "ICLR 2026 paper accepted"
