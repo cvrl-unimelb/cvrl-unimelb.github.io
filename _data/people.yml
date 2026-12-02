@@ -119,6 +119,23 @@ phd:
     email: ""
     website: ""
 
+  - name: "Shahin Hakemi (UWA)"
+    photo: ""
+    since: 2024
+    thesis: "Advancing Generative Visual Models"
+    interests: ["Machine Learning", "Deep Learning", "Generative AI"]
+    supervisors: "Naveed Akhtar, Ajmal Mian (UWA), Ghulam Hassan Mubashar (UWA)"
+    email: ""
+    website: ""
+
+  - name: "Danish Ali (UWA)"
+    photo: ""
+    since: 2024
+    thesis: "Effective Brain Tumor Segmentation with Generative Visual Technologies"
+    interests: ["Machine Learning", "Deep Learning", "Brain Tumor Segmentation"]
+    supervisors: "Naveed Akhtar, Ajmal Mian (UWA), Ghulam Hassan Mubashar (UWA)"
+    email: ""
+    website: ""
 # Master's students: same format as PhD (the section appears once an entry is added)
 masters: []
 
