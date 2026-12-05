@@ -48,7 +48,7 @@ faculty:
 
 phd:
   - name: "Ali Alrasheed"
-    photo: ""   # photo not uploaded yet
+    photo: "ali-alrasheed.jpeg"   # photo not uploaded yet
     since: 2025
     thesis: "Learning Latent World Models for Sequential Decision-Making"
     interests: ["World Models", "Vision-Language Models", "Sequential Decision-Making"]
