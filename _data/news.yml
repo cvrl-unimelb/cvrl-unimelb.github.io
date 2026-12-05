@@ -12,6 +12,11 @@
 #  Items are sorted by date automatically, so order here does not matter.
 # =====================================================================
 
+- date: 2026-12-01
+  type: award
+  title: "DICTA Best Paper Runner-up"
+  text: "Paper on fixing latent hallucinations in World Models won APRS/IEEE Best Student Paper runner-up place at DICTA 2026."
+
 - date: 2026-12-02
   type: paper
   title: "AAAI 2027 paper accepted"
