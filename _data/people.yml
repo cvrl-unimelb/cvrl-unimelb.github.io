@@ -154,9 +154,37 @@ phd:
     supervisors: "Naveed Akhtar, Jean Honorio"
     email: ""
     website: ""
-    
+
+  - name: "Suhail Najeeb"
+    photo: ""
+    since: 2024
+    thesis: "Towards efficient object detection"
+    interests: ["Object Detection", "Deep Learning", "Vision Transformers"]
+    supervisors: "Naveed Akhtar, Kris Ehinger"
+    email: ""
+    website: ""
+
+  - name: "Binxin Luo (Visiting - UCAS)"
+    photo: ""
+    since: 2026
+    thesis: "3D Object Tracking"
+    interests: ["Object Tracking", "Deep Learning", "3D Vision"]
+    supervisors: "Naveed Akhtar"
+    email: ""
+    website: ""
+
+  - name: "Lin Sun (Visiting - HU)"
+    photo: ""
+    since: 2026
+    thesis: "Egocentric Action Recognition"
+    interests: ["Action Recognition", "Deep Learning", "Ego-centric"]
+    supervisors: "Naveed Akhtar"
+    email: ""
+    website: ""  
 # Master's students: same format as PhD (the section appears once an entry is added)
 masters: []
 
 # Alumni: name, role (e.g. "PhD 2027"), now (current position), website
-alumni: []
+alumni: 
+  - name: "Li Liang"
+    role: "PhD 2026" 
