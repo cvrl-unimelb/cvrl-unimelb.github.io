@@ -129,7 +129,7 @@ phd:
     website: ""
 
   - name: "Danish Ali (UWA)"
-    photo: ""
+    photo: "danish-ali.png"
     since: 2024
     thesis: "Effective Brain Tumor Segmentation with Generative Visual Technologies"
     interests: ["Machine Learning", "Deep Learning", "Brain Tumor Segmentation"]
@@ -156,7 +156,7 @@ phd:
     website: ""
 
   - name: "Mansour Safar Poor"
-    photo: ""
+    photo: "mansour-safar-poor.jpg"
     since: 2025
     thesis: "Tighter Generalization Bounds for Deep Learning"
     interests: ["Machine Learning", "Deep Learning", "Non-convex Optimization"]
@@ -165,7 +165,7 @@ phd:
     website: ""
 
   - name: "Suhail Najeeb"
-    photo: ""
+    photo: "suhail-najeeb.png"
     since: 2024
     thesis: "Towards efficient object detection"
     interests: ["Object Detection", "Deep Learning", "Vision Transformers"]
