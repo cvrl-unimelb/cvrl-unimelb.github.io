@@ -186,5 +186,17 @@ masters: []
 
 # Alumni: name, role (e.g. "PhD 2027"), now (current position), website
 alumni: 
-  - name: "Li Liang"
+  - name: "Zechuan Li (Visitor - HU)"
     role: "PhD 2026" 
+
+  - name: "HongKai Wei (Visitor - CU)"
+    role: "PhD 2026" 
+
+  - name: "Panfei Cheng (Visitor - HU)"
+    role: "PhD 2026" 
+  
+  - name: "Li Liang (UWA)"
+    role: "PhD 2026" 
+
+  - name: "Peiyu Yang (UWA)"
+    role: "PhD 2025" 
