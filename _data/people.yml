@@ -136,6 +136,25 @@ phd:
     supervisors: "Naveed Akhtar, Ajmal Mian (UWA), Ghulam Hassan Mubashar (UWA)"
     email: ""
     website: ""
+
+  - name: "Hanchen Zhang"
+    photo: ""
+    since: 2026
+    thesis: "Deep Learning: Novel algorithms and limits"
+    interests: ["Machine Learning", "Deep Learning", "Non-convex Optimization"]
+    supervisors: "Naveed Akhtar, Jean Honorio"
+    email: ""
+    website: ""
+
+  - name: "Mansour Safar Poor"
+    photo: ""
+    since: 2025
+    thesis: "Tighter Generalization Bounds for Deep Learning"
+    interests: ["Machine Learning", "Deep Learning", "Non-convex Optimization"]
+    supervisors: "Naveed Akhtar, Jean Honorio"
+    email: ""
+    website: ""
+    
 # Master's students: same format as PhD (the section appears once an entry is added)
 masters: []
 
