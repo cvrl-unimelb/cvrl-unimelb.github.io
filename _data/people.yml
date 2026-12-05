@@ -137,6 +137,15 @@ phd:
     email: ""
     website: ""
 
+  - name: "Wafa Alharbi"
+    photo: ""
+    since: 2027
+    thesis: "Towards Affective Machine Perception"
+    interests: ["Computer Vision", "Deep Learning", "Affective Machine Learning"]
+    supervisors: "Naveed Akhtar, Eun-Jung Holden"
+    email: ""
+    website: ""
+
   - name: "Hanchen Zhang"
     photo: ""
     since: 2026
@@ -161,6 +170,15 @@ phd:
     thesis: "Towards efficient object detection"
     interests: ["Object Detection", "Deep Learning", "Vision Transformers"]
     supervisors: "Naveed Akhtar, Kris Ehinger"
+    email: ""
+    website: ""
+
+  - name: "Licheng Zhang"
+    photo: ""
+    since: 2024
+    thesis: "Automated Image Difference Description"
+    interests: ["Remote Sensing", "Deep Learning", "Image Description"]
+    supervisors: "Naveed Akhtar, Alistair Moffat"
     email: ""
     website: ""
 
