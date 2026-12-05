@@ -183,7 +183,7 @@ phd:
     website: ""
 
   - name: "Binxin Luo (Visiting - UCAS)"
-    photo: ""
+    photo: "binxin-luo.png"
     since: 2026
     thesis: "3D Object Tracking"
     interests: ["Object Tracking", "Deep Learning", "3D Vision"]
@@ -192,7 +192,7 @@ phd:
     website: ""
 
   - name: "Lin Sun (Visiting - HU)"
-    photo: "binxin-luo.png"
+    photo: ""
     since: 2026
     thesis: "Egocentric Action Recognition"
     interests: ["Action Recognition", "Deep Learning", "Ego-centric"]
