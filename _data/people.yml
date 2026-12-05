@@ -192,7 +192,7 @@ phd:
     website: ""
 
   - name: "Lin Sun (Visiting - HU)"
-    photo: ""
+    photo: "binxin-luo.png"
     since: 2026
     thesis: "Egocentric Action Recognition"
     interests: ["Action Recognition", "Deep Learning", "Ego-centric"]
